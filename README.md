@@ -55,11 +55,35 @@ The App Store link carries `ct=spweb-<guide>-<lang>` and the Google Play link a 
 read it from Web Referrer instead. The steps describe the iPhone app; the Google Play link is labelled as the Android version
 and makes no claim about Android features.
 
+### Android how-to guides (KAN-1318)
+
+Job-specific pages for the Android app, in en / ja only. They share `guide.css` and follow the same rules as the guides above
+(no free alternatives, no limits of SoundPull, JSON-LD copied word for word from `ol.steps` and `dl.faq`, 3 FAQs).
+
+| Page | English URL |
+|------|-------------|
+| Convert a video to MP3 on Android | `guide-android-video-to-mp3.html` |
+| Convert a voice recording to MP3 on Android | `guide-android-recording-mp3.html` |
+
+- Button names must match the Android app word for word: `soundpull-app/src/i18n/index.ts` with the Android overrides in
+  `src/i18n/androidOverrides.ts` applied (Google Play release 1.6.0 = tag `android-release-2`). When the Android labels change, update these pages.
+- Describe only what the Android release has. Leave out transcription, FLAC / ALAC / AIFF and the quality settings, which are hidden on Android.
+  Do not make merging the subject of a page until the merge fix (soundpull-app D-96) is on Google Play.
+- Save to device (and with it the ringtone list) appears only on Android 10 and later, so those steps say "(Android 10 and later)",
+  as the Google Play listing does. Do not add other version requirements.
+- Do not name other companies' apps (recorder apps, galleries, file managers); use the generic words.
+- The Google Play link comes first and carries `utm_campaign=spweb-<guide>-<lang>`; the App Store link carries `ct=spweb-<guide>-<lang>`.
+  Each page links to its iPhone counterpart, and the iPhone guides in en / ja link back to both Android pages.
+
 ### Top page (KAN-1162)
 
-`index.html` is the product entrance: what the App does, its main uses, a link to the App Store
-(`https://apps.apple.com/app/id6780130646`), then the guides and the policy table.
-It carries a `SoftwareApplication` JSON-LD block (name, operatingSystem, applicationCategory, App Store URL, dateModified).
+`index.html` is the product entrance: what the App does, its main uses on iPhone with a link to the App Store
+(`https://apps.apple.com/app/id6780130646`), its main uses on Android with a link to Google Play
+(`https://play.google.com/store/apps/details?id=com.naruberio.soundpull`, with `referrer` `utm_medium=top`, `utm_campaign=spweb-top-en`; KAN-1318),
+then the guides (one table per OS) and the policy table. The Google Play link is a text button like the App Store one, not Google's badge.
+The Android uses list only features of the Android release (see the Android how-to guides above).
+It carries a JSON-LD `@graph` with one `SoftwareApplication` per OS (name, description, operatingSystem, applicationCategory, store URL, dateModified).
+The two are kept apart because the features differ between iOS and Android.
 Do not add `offers` or any price, and do not say the App is paid, so a price change never needs a page edit.
 Without `offers` and a rating, Google does not show it as a software rich result and Search Console may list it as invalid; that is accepted, so do not add a price to clear the warning.
 Do not name the publisher or mention that it is made by one person in the blurb or the JSON-LD.
@@ -70,7 +94,7 @@ When the uses or the blurb change, update the `<title>`, the meta description, `
 ### Discovery files
 
 - `sitemap.xml` lists every page. Update it when pages are added or removed
-  (the guides also carry their en / ja / de alternates there).
+  (the guides also carry their en / ja / de alternates there; the Android guides carry en / ja).
   Search engines read it only after it is registered in Bing Webmaster Tools or Google Search Console:
   there is no robots.txt at the host root (`naruberio.github.io`) to point to it, and IndexNow does not read sitemaps.
 - `<32 hex>.txt` is the IndexNow key (public by design). After publishing changed pages,

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How to convert a voice recording to MP3 on Android – SoundPull</title>
+  <meta name="description" content="Convert a voice recording to MP3 on Android without uploading it. Open it in SoundPull or share it from your recorder app, then save or send the MP3.">
+  <!-- Android 向けの用途別ページ（KAN-1318）。英語版が正本。ボタン名は Play の 1.6.0（android-release-2）の en の文言にそろえる。
+       録音アプリの名前は他社の商標なので出さず、「録音アプリ」の一般の語で書く。
+       共有で受け取れるのは intent filter の SEND（audio/*）による（D-68）。実在の録音アプリからの共有は実機で確かめていないので、
+       手順の主は「From Files」にし、共有は見つからないときの道として書く（iOS のボイスメモのページの D-42 と同じ考え方） -->
+  <link rel="canonical" href="https://naruberio.github.io/soundpull-legal/guide-android-recording-mp3.html">
+  <link rel="alternate" hreflang="en" href="https://naruberio.github.io/soundpull-legal/guide-android-recording-mp3.html">
+  <link rel="alternate" hreflang="ja" href="https://naruberio.github.io/soundpull-legal/guide-android-recording-mp3-ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://naruberio.github.io/soundpull-legal/guide-android-recording-mp3.html">
+  <link rel="stylesheet" href="./guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "How to convert a voice recording to MP3 on Android",
+      "inLanguage": "en",
+      "url": "https://naruberio.github.io/soundpull-legal/guide-android-recording-mp3.html",
+      "dateModified": "2026-12-27",
+      "tool": {
+        "@type": "HowToTool",
+        "name": "SoundPull (app)"
+      },
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Open SoundPull and tap MP3 under Output format."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Tap From Files, go to the folder where your recorder app keeps its recordings and tap the one you want. If it isn't there, open the recording in the recorder app, use its share option and pick SoundPull."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Extracting audio… is shown while SoundPull converts the recording. Wait for Audio extracted."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "text": "Tap Save to device (Android 10 and later) to keep the MP3 in Music/SoundPull, or Share to hand it to the app that needs it, such as email or a chat."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my recording sent anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SoundPull converts it on your phone and has no server that could receive it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SoundPull is bought once on Google Play, with no subscription and no ads, and nothing inside the app costs extra. The price for your country is on Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the original recording change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SoundPull writes a new MP3 and leaves the original recording as it was."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a href="./">SoundPull · guides and help</a>
+    <nav aria-label="Language"><strong aria-current="page">English</strong> · <a href="./guide-android-recording-mp3-ja.html" lang="ja" hreflang="ja">日本語</a></nav>
+  </header>
+
+  <main>
+    <h1>How to convert a voice recording to MP3 on Android</h1>
+    <p class="answer"><strong>Short answer:</strong> set SoundPull to <span class="ui">MP3</span>, then open the recording with <span class="ui">From Files</span> or share it to SoundPull from your recorder app. SoundPull writes a new MP3 on your phone. The original recording stays as it was, and nothing is uploaded.</p>
+
+    <h2>Steps in SoundPull</h2>
+    <ol class="steps">
+      <li>Open SoundPull and tap <span class="ui">MP3</span> under <span class="ui">Output format</span>.</li>
+      <li>Tap <span class="ui">From Files</span>, go to the folder where your recorder app keeps its recordings and tap the one you want. If it isn't there, open the recording in the recorder app, use its share option and pick SoundPull.</li>
+      <li><span class="ui">Extracting audio…</span> is shown while SoundPull converts the recording. Wait for <span class="ui">Audio extracted</span>.</li>
+      <li>Tap <span class="ui">Save to device</span> (Android 10 and later) to keep the MP3 in <code>Music/SoundPull</code>, or <span class="ui">Share</span> to hand it to the app that needs it, such as email or a chat.</li>
+    </ol>
+    <p>If the recording is quiet, turn on <span class="ui">Match the volume</span> before you open it, and the MP3 comes out at a level that is easier to hear. To keep only one part, such as a single answer in an interview, turn on <span class="ui">Trim a section</span> before you open it, then set the start and end. Got a pile of recordings? <span class="ui">Batch extract</span> on the home screen converts them in a row.</p>
+
+    <h2>Questions</h2>
+    <dl class="faq">
+      <dt>Is my recording sent anywhere?</dt>
+      <dd>No. SoundPull converts it on your phone and has no server that could receive it.</dd>
+      <dt>Do I need a subscription?</dt>
+      <dd>No. SoundPull is bought once on Google Play, with no subscription and no ads, and nothing inside the app costs extra. The price for your country is on Google Play.</dd>
+      <dt>Will the original recording change?</dt>
+      <dd>No. SoundPull writes a new MP3 and leaves the original recording as it was.</dd>
+    </dl>
+
+    <p class="get"><a href="https://play.google.com/store/apps/details?id=com.naruberio.soundpull&amp;referrer=utm_source%3Dsoundpull-legal%26utm_medium%3Dguide%26utm_campaign%3Dspweb-android-recording-mp3-en">Get SoundPull on Google Play</a></p>
+    <p class="get"><a href="https://apps.apple.com/app/apple-store/id6780130646?ct=spweb-android-recording-mp3-en&amp;mt=8">iPhone: get SoundPull on the App Store</a></p>
+
+    <h2>More guides</h2>
+    <ul class="more">
+      <li><a href="./guide-android-video-to-mp3.html">How to convert a video to MP3 on Android</a></li>
+      <li><a href="./guide-voice-memo-mp3.html">On iPhone: how to convert a voice memo to MP3</a></li>
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <p>naruberio · <a href="./support.html#android">Support</a> · <a href="./privacy-policy.html#android">Privacy Policy</a> · <a href="./terms.html#google">Terms of Use</a></p>
+  </footer>
+</body>
+</html>
