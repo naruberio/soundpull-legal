@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>How to convert a video to MP3 on Android (or M4A, WAV) – SoundPull</title>
+  <meta name="description" content="Turn a video on your Android phone into an MP3, M4A or WAV file without uploading it. The steps in SoundPull, plus converting several videos at once and saving a ringtone.">
+  <!-- Android 向けの用途別ページ（KAN-1318）。英語版が正本。ボタン名は Play の 1.6.0（soundpull-app の android-release-2）の
+       en の文言と一字一句そろえる（src/i18n/index.ts を src/i18n/androidOverrides.ts で上書きした語）。
+       Android で隠している文字起こし・FLAC/ALAC/AIFF・品質の選択と、1.6.0 に不具合のある結合（D-96）は書かない。
+       「Android 10 以上」は、端末に保存のボタンが API 29 以上にしか出ないため（D-72）。Play の掲載文と同じ書き方にした -->
+  <link rel="canonical" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html">
+  <link rel="alternate" hreflang="en" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html">
+  <link rel="alternate" hreflang="ja" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3-ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html">
+  <link rel="stylesheet" href="./guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "How to convert a video to MP3 on Android",
+      "inLanguage": "en",
+      "url": "https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html",
+      "dateModified": "2026-12-27",
+      "tool": {
+        "@type": "HowToTool",
+        "name": "SoundPull (app)"
+      },
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "Open SoundPull and tap MP3 under Output format. Pick M4A or WAV instead if the next app asks for one of those."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "Tap Choose Video to pick a video from your gallery, or From Files to find one in your phone's storage."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "Extracting audio… stays on the screen while the sound is converted. A long video needs more time."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "text": "When Audio extracted appears, tap Save to device (Android 10 and later). The MP3 goes to Music/SoundPull, and the screen shows its file name. To send it straight to another app, tap Share."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does SoundPull upload my video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The conversion happens on your phone, and SoundPull has no server to send files to."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. SoundPull is bought once on Google Play, with no subscription and no ads, and nothing inside the app costs extra. The price for your country is on Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert several videos at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open Batch extract, add the videos and tap Start. SoundPull converts them one by one."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a href="./">SoundPull · guides and help</a>
+    <nav aria-label="Language"><strong aria-current="page">English</strong> · <a href="./guide-android-video-to-mp3-ja.html" lang="ja" hreflang="ja">日本語</a></nav>
+  </header>
+
+  <main>
+    <h1>How to convert a video to MP3 on Android</h1>
+    <p class="answer"><strong>Short answer:</strong> in SoundPull, set <span class="ui">Output format</span> to <span class="ui">MP3</span> and choose the video from your gallery or your files. The sound is converted on your phone, and <span class="ui">Save to device</span> puts the MP3 in your Music folder. The video is not uploaded, and it stays as it was.</p>
+
+    <h2>Steps in SoundPull</h2>
+    <ol class="steps">
+      <li>Open SoundPull and tap <span class="ui">MP3</span> under <span class="ui">Output format</span>. Pick <span class="ui">M4A</span> or <span class="ui">WAV</span> instead if the next app asks for one of those.</li>
+      <li>Tap <span class="ui">Choose Video</span> to pick a video from your gallery, or <span class="ui">From Files</span> to find one in your phone's storage.</li>
+      <li><span class="ui">Extracting audio…</span> stays on the screen while the sound is converted. A long video needs more time.</li>
+      <li>When <span class="ui">Audio extracted</span> appears, tap <span class="ui">Save to device</span> (Android 10 and later). The MP3 goes to <code>Music/SoundPull</code>, and the screen shows its file name. To send it straight to another app, tap <span class="ui">Share</span>.</li>
+    </ol>
+    <p>To keep only part of the soundtrack, switch on <span class="ui">Trim a section</span> first, pick the video and mark where the part starts and ends. You can also share a video to SoundPull from the app that is showing it, such as your gallery or a chat app.</p>
+
+    <h2>Several videos at once</h2>
+    <p>Tap <span class="ui">Batch extract</span>, the link near the foot of the home screen. Add the videos with <span class="ui">Choose Video</span> or <span class="ui">From Files</span>, then tap <span class="ui">Start</span>. SoundPull converts them one by one in the output format set on the home screen, and each finished file gets its own <span class="ui">Share</span> button.</p>
+
+    <h2>A ringtone from a video</h2>
+    <p>Tap <span class="ui">Ringtone</span> under <span class="ui">Output format</span>, then choose the video. A ringtone can be up to 30 seconds, so when the video is longer SoundPull asks which part to use; set it and tap <span class="ui">Extract</span>. After <span class="ui">Save to device</span> (Android 10 and later), the file is in your phone's list of ringtones, and <span class="ui">Open sound settings</span> takes you to where you choose it. The names of those settings vary between phone makers.</p>
+
+    <h2>MP3, M4A or WAV?</h2>
+    <div class="wrap">
+      <table>
+        <thead><tr><th scope="col">Format</th><th scope="col">When to pick it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">MP3</th><td>The safe choice when you don't know what will play the file: car stereos, older players, upload forms that list only MP3.</td></tr>
+          <tr><th scope="row">M4A (AAC)</th><td>A compact file that most phones and music apps play.</td></tr>
+          <tr><th scope="row">WAV</th><td>Uncompressed sound for audio editors. Expect much bigger files.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Questions</h2>
+    <dl class="faq">
+      <dt>Does SoundPull upload my video?</dt>
+      <dd>No. The conversion happens on your phone, and SoundPull has no server to send files to.</dd>
+      <dt>Do I need a subscription?</dt>
+      <dd>No. SoundPull is bought once on Google Play, with no subscription and no ads, and nothing inside the app costs extra. The price for your country is on Google Play.</dd>
+      <dt>Can I convert several videos at once?</dt>
+      <dd>Yes. Open <span class="ui">Batch extract</span>, add the videos and tap <span class="ui">Start</span>. SoundPull converts them one by one.</dd>
+    </dl>
+
+    <p class="get"><a href="https://play.google.com/store/apps/details?id=com.naruberio.soundpull&amp;referrer=utm_source%3Dsoundpull-legal%26utm_medium%3Dguide%26utm_campaign%3Dspweb-android-video-to-mp3-en">Get SoundPull on Google Play</a></p>
+    <p class="get"><a href="https://apps.apple.com/app/apple-store/id6780130646?ct=spweb-android-video-to-mp3-en&amp;mt=8">iPhone: get SoundPull on the App Store</a></p>
+
+    <h2>More guides</h2>
+    <ul class="more">
+      <li><a href="./guide-android-recording-mp3.html">How to convert a voice recording to MP3 on Android</a></li>
+      <li><a href="./guide-extract-audio.html">On iPhone: how to extract audio from a video</a></li>
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <p>naruberio · <a href="./support.html#android">Support</a> · <a href="./privacy-policy.html#android">Privacy Policy</a> · <a href="./terms.html#google">Terms of Use</a></p>
+  </footer>
+</body>
+</html>

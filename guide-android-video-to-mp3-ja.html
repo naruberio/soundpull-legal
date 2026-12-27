@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Android で動画を MP3 に変換する方法（M4A・WAV も）– SoundPull</title>
+  <meta name="description" content="Android のスマホで、動画をアップロードせずに MP3・M4A・WAV の音声ファイルにする手順。SoundPull での操作と、まとめて変換する方法、着信音にする方法。">
+  <!-- Android 向けの用途別ページ（KAN-1318）。英語版が正本。ボタン名は Play の 1.6.0（android-release-2）の ja の文言と一字一句そろえる
+       （src/i18n/index.ts を src/i18n/androidOverrides.ts で上書きした語）。iOS のページの文は写さず、Android の画面の流れで書く -->
+  <link rel="canonical" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3-ja.html">
+  <link rel="alternate" hreflang="en" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html">
+  <link rel="alternate" hreflang="ja" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3-ja.html">
+  <link rel="alternate" hreflang="x-default" href="https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3.html">
+  <link rel="stylesheet" href="./guide.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "Android で動画を MP3 に変換する方法",
+      "inLanguage": "ja",
+      "url": "https://naruberio.github.io/soundpull-legal/guide-android-video-to-mp3-ja.html",
+      "dateModified": "2026-12-27",
+      "tool": {
+        "@type": "HowToTool",
+        "name": "SoundPull（アプリ）"
+      },
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "text": "SoundPull を開き、出力形式の MP3 をタップします。送り先のアプリが求めるなら、M4A か WAV を選びます。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "text": "ギャラリーの動画なら 動画を選択、端末のストレージにある動画なら ファイルから選択 をタップして選びます。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "text": "変換している間は 音声を抽出中… と表示されます。動画が長いと、そのぶん待ち時間も長くなります。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "text": "音声を抽出しました と出たら 端末に保存（Android 10 以上）をタップします。MP3 は Music/SoundPull に入り、画面にファイル名が出ます。ほかのアプリへそのまま送るときは 共有 をタップします。"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "SoundPull は動画をアップロードしますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。変換はスマホの中で行われ、SoundPull にはファイルを送る先のサーバーがありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "サブスクリプションは必要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。Google Play で一度購入するだけで、サブスクリプションも広告もなく、アプリの中で追加の支払いもありません。価格は国ごとに Google Play に表示されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "複数の動画をまとめて変換できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。一括抽出 を開いて動画を加え、抽出を開始 をタップすると、1 本ずつ変換します。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a href="./">SoundPull · 使い方とヘルプ</a>
+    <nav aria-label="言語"><a href="./guide-android-video-to-mp3.html" lang="en" hreflang="en">English</a> · <strong aria-current="page">日本語</strong></nav>
+  </header>
+
+  <main>
+    <h1>Android で動画を MP3 に変換する方法</h1>
+    <p class="answer"><strong>結論:</strong> SoundPull の<span class="ui">出力形式</span>で <span class="ui">MP3</span> を選び、ギャラリーかファイルから動画を選びます。変換はスマホの中で行われ、<span class="ui">端末に保存</span> で MP3 が Music フォルダに入ります。動画をアップロードすることも、元の動画が書き換わることもありません。</p>
+
+    <h2>SoundPull の操作</h2>
+    <ol class="steps">
+      <li>SoundPull を開き、<span class="ui">出力形式</span>の <span class="ui">MP3</span> をタップします。送り先のアプリが求めるなら、<span class="ui">M4A</span> か <span class="ui">WAV</span> を選びます。</li>
+      <li>ギャラリーの動画なら <span class="ui">動画を選択</span>、端末のストレージにある動画なら <span class="ui">ファイルから選択</span> をタップして選びます。</li>
+      <li>変換している間は <span class="ui">音声を抽出中…</span> と表示されます。動画が長いと、そのぶん待ち時間も長くなります。</li>
+      <li><span class="ui">音声を抽出しました</span> と出たら <span class="ui">端末に保存</span>（Android 10 以上）をタップします。MP3 は <code>Music/SoundPull</code> に入り、画面にファイル名が出ます。ほかのアプリへそのまま送るときは <span class="ui">共有</span> をタップします。</li>
+    </ol>
+    <p>音声の一部だけが要るときは、動画を選ぶ前に <span class="ui">区間を指定</span> をオンにして、始まりと終わりを決めます。ギャラリーやチャットのアプリで開いている動画を、そのアプリの共有から SoundPull に送ることもできます。</p>
+
+    <h2>動画をまとめて変換する</h2>
+    <p>ホーム画面の下にある <span class="ui">一括抽出</span> を開き、<span class="ui">動画を選択</span> か <span class="ui">ファイルから選択</span> で動画を加えて、<span class="ui">抽出を開始</span> をタップします。ホーム画面で選んだ出力形式で 1 本ずつ変換し、できたファイルにはそれぞれ <span class="ui">共有</span> のボタンが付きます。</p>
+
+    <h2>動画から着信音を作る</h2>
+    <p><span class="ui">出力形式</span>で <span class="ui">着信音</span> を選んでから動画を選びます。着信音は 30 秒までなので、動画がそれより長いと使う区間を聞かれます。区間を決めて <span class="ui">抽出する</span> をタップし、<span class="ui">端末に保存</span>（Android 10 以上）をタップすると、端末の着信音の一覧に入ります。<span class="ui">音の設定を開く</span> から、着信音を選ぶ画面へ進めます。設定の項目の名前は、メーカーによって違います。</p>
+
+    <h2>MP3・M4A・WAV のどれにする？</h2>
+    <div class="wrap">
+      <table>
+        <thead><tr><th scope="col">形式</th><th scope="col">選ぶとき</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">MP3</th><td>何で再生するか分からないときの無難な形式。カーオーディオや古いプレーヤー、MP3 だけを受け付けるアップロード先にも。</td></tr>
+          <tr><th scope="row">M4A（AAC）</th><td>コンパクトなファイルで、たいていのスマホや音楽アプリで再生できます。</td></tr>
+          <tr><th scope="row">WAV</th><td>圧縮しない音声で、音声の編集ソフト向け。ファイルはずっと大きくなります。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>よくある質問</h2>
+    <dl class="faq">
+      <dt>SoundPull は動画をアップロードしますか？</dt>
+      <dd>いいえ。変換はスマホの中で行われ、SoundPull にはファイルを送る先のサーバーがありません。</dd>
+      <dt>サブスクリプションは必要ですか？</dt>
+      <dd>いいえ。Google Play で一度購入するだけで、サブスクリプションも広告もなく、アプリの中で追加の支払いもありません。価格は国ごとに Google Play に表示されます。</dd>
+      <dt>複数の動画をまとめて変換できますか？</dt>
+      <dd>はい。<span class="ui">一括抽出</span> を開いて動画を加え、<span class="ui">抽出を開始</span> をタップすると、1 本ずつ変換します。</dd>
+    </dl>
+
+    <p class="get"><a href="https://play.google.com/store/apps/details?id=com.naruberio.soundpull&amp;referrer=utm_source%3Dsoundpull-legal%26utm_medium%3Dguide%26utm_campaign%3Dspweb-android-video-to-mp3-ja">Google Play で SoundPull を見る</a></p>
+    <p class="get"><a href="https://apps.apple.com/app/apple-store/id6780130646?ct=spweb-android-video-to-mp3-ja&amp;mt=8">iPhone 版は App Store で見る</a></p>
+
+    <h2>ほかの使い方</h2>
+    <ul class="more">
+      <li><a href="./guide-android-recording-mp3-ja.html">Android で録音したファイルを MP3 に変換する方法</a></li>
+      <li><a href="./guide-extract-audio-ja.html">iPhone の場合: 動画から音声だけを取り出す方法</a></li>
+    </ul>
+  </main>
+
+  <footer class="foot">
+    <p>naruberio · <a href="./support-ja.html#android">サポート</a> · <a href="./privacy-policy-ja.html#android">プライバシーポリシー</a> · <a href="./terms-ja.html#google">利用規約</a></p>
+  </footer>
+</body>
+</html>

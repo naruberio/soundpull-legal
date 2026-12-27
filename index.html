@@ -6,26 +6,44 @@
   <!-- Search Console の URL プレフィックスの所有権の確認（KAN-1085）。消すと確認が外れる -->
   <meta name="google-site-verification" content="dZ4tVzoj2t6znDYJOujtwPIQwK2kPc0cLNRVW-V4wEM" />
   <meta name="color-scheme" content="light dark">
-  <title>SoundPull – Extract audio from videos on iPhone</title>
+  <title>SoundPull – Extract audio from videos on iPhone and Android</title>
   <link rel="canonical" href="https://naruberio.github.io/soundpull-legal/">
-  <meta name="description" content="SoundPull is an iPhone app that pulls the sound out of videos as M4A, MP3 or WAV, converts and merges audio files, makes ringtones and turns speech into text, all on the device.">
-  <!-- トップは製品の入口（KAN-1162）。何をするアプリか → 主な用途 → App Store → 説明ページ → 法務の順に置く。
+  <meta name="description" content="SoundPull is an app for iPhone and Android that pulls the sound out of videos as M4A, MP3 or WAV, converts recordings and other audio files and makes ringtones, all on the device.">
+  <!-- トップは製品の入口（KAN-1162）。何をするアプリか → OS ごとの主な用途とストア → 説明ページ → 法務の順に置く。
        法務の「言語 × 文書」の表（KAN-874）は残し、下に回した。
-       掲載文と同じく、価格・有料であること・無料の代替手段・自社の制約・社名は書かない（soundpull-app D-58 / D-59） -->
+       掲載文と同じく、価格・有料であること・無料の代替手段・自社の制約・社名は書かない（soundpull-app D-58 / D-59）。
+       KAN-1318 で Android の節と Google Play への入口を足した。OS で機能が違うので用途は OS ごとに分け、
+       Android の節には Play の 1.6.0 にある機能だけを書く（文字起こし・FLAC など・品質の選択と、不具合のある結合（D-96）は書かない）。
+       Play への入口は文字のリンクにした（App Store も Apple のバッジでなく文字のボタンなので、そろえる） -->
   <!-- 構造化データ（KAN-1162）。AI の検索や Bing が「何のアプリか」を拾えるように SoftwareApplication を置く。
        offers（価格）は入れない: 価格を変えるたびにページを直す手間を生まないため（掲載文に価格を書かないのと同じ理由）。
-       url を App Store にしているのは、独自ドメインへの切り替え（KAN-1085）でページの URL が変わっても直さずに済むようにするため -->
+       url を各ストアにしているのは、独自ドメインへの切り替え（KAN-1085）でページの URL が変わっても直さずに済むようにするため。
+       KAN-1318 で Android を足した。機能が OS で違うので、1 つの項目に operatingSystem を並べず、OS ごとに項目を分ける -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "SoundPull",
-    "description": "Pull the sound out of videos as M4A, MP3 or WAV, convert and merge audio files, make ringtones and turn speech into text, all on your iPhone.",
-    "operatingSystem": "iOS",
-    "applicationCategory": "UtilitiesApplication",
-    "url": "https://apps.apple.com/app/id6780130646",
-    "downloadUrl": "https://apps.apple.com/app/id6780130646",
-    "dateModified": "2026-10-30"
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "SoundPull",
+        "description": "Pull the sound out of videos as M4A, MP3 or WAV, convert and merge audio files, make ringtones and turn speech into text, all on your iPhone.",
+        "operatingSystem": "iOS",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://apps.apple.com/app/id6780130646",
+        "downloadUrl": "https://apps.apple.com/app/id6780130646",
+        "dateModified": "2026-12-27"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "SoundPull",
+        "description": "Pull the sound out of videos as MP3, M4A or WAV, convert recordings and other audio files, trim them, convert several at once and save ringtones, all on your Android device.",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://play.google.com/store/apps/details?id=com.naruberio.soundpull",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.naruberio.soundpull",
+        "dateModified": "2026-12-27"
+      }
+    ]
   }
   </script>
   <style>
@@ -54,6 +72,8 @@
     .grid thead th { font-size: 0.78rem; letter-spacing: 0.04em; color: var(--soft); }
     .grid tbody th { font-weight: 600; white-space: nowrap; }
     h2 { font-size: 1.2rem; line-height: 1.4; margin: 2.25rem 0 0.25rem; }
+    /* 説明ページの表を OS ごとに分けた小見出し（KAN-1318） */
+    h3 { font-size: 1rem; line-height: 1.4; margin: 1.5rem 0 0; }
     .lead { font-size: 1.1rem; margin: 0 0 1rem; }
     .uses { padding-inline-start: 1.3rem; margin: 0 0 1.5rem; }
     .uses li { margin-block: 0.3rem; }
@@ -67,7 +87,9 @@
 <body>
   <main>
     <h1>SoundPull</h1>
-    <p class="lead">An iPhone app that pulls the sound out of your videos and works with audio files, all on the device. Nothing is uploaded.</p>
+    <p class="lead">An app for iPhone and Android that pulls the sound out of your videos and works with audio files, all on the device. Nothing is uploaded.</p>
+
+    <h2 id="iphone">On iPhone</h2>
     <ul class="uses">
       <li>Save the soundtrack of a video, or just a trimmed part of it, as M4A, MP3 or WAV.</li>
       <li>Convert audio files, including voice memos, to another format.</li>
@@ -77,9 +99,21 @@
     </ul>
     <p><a class="store" href="https://apps.apple.com/app/id6780130646">View SoundPull on the App Store</a></p>
 
-    <!-- 用途別の説明ページ（KAN-944 / soundpull-app D-57）。法務の表と同じ「言語 × 文書」の形にそろえる -->
+    <!-- Android の節（KAN-1318）。Play へのリンクの referrer は説明ページ（KAN-1242）と同じ形で、utm_medium だけ top にする -->
+    <h2 id="android">On Android</h2>
+    <ul class="uses">
+      <li>Turn a video into MP3, M4A or WAV, the whole soundtrack or only the part you trim.</li>
+      <li>Convert recordings and other audio files, opened from your files or shared from another app.</li>
+      <li>Convert a batch of videos in one go.</li>
+      <li>Save a short part as a ringtone that goes into your phone's ringtone list (Android 10 and later).</li>
+    </ul>
+    <p><a class="store" href="https://play.google.com/store/apps/details?id=com.naruberio.soundpull&amp;referrer=utm_source%3Dsoundpull-legal%26utm_medium%3Dtop%26utm_campaign%3Dspweb-top-en">View SoundPull on Google Play</a></p>
+
+    <!-- 用途別の説明ページ（KAN-944 / soundpull-app D-57）。法務の表と同じ「言語 × 文書」の形にそろえる。
+         Android のページ（KAN-1318）は en / ja だけなので、OS ごとに表を分ける -->
     <h2 id="guides">How-to guides</h2>
     <p>Step-by-step pages for common jobs with SoundPull.</p>
+    <h3 id="guides-iphone">For iPhone</h3>
     <div class="wrap">
       <table class="grid">
         <thead><tr><th>Language</th><th>Video to audio</th><th>Voice memo to MP3</th><th>Merge audio</th></tr></thead>
@@ -87,6 +121,16 @@
           <tr><th scope="row">English</th><td><a href="./guide-extract-audio.html">Extract audio</a></td><td><a href="./guide-voice-memo-mp3.html">Voice memo to MP3</a></td><td><a href="./guide-merge-audio.html">Merge audio</a></td></tr>
           <tr lang="ja"><th scope="row">日本語</th><td><a href="./guide-extract-audio-ja.html">動画から音声を取り出す</a></td><td><a href="./guide-voice-memo-mp3-ja.html">ボイスメモを MP3 に</a></td><td><a href="./guide-merge-audio-ja.html">音声を結合する</a></td></tr>
           <tr lang="de"><th scope="row">Deutsch</th><td><a href="./guide-extract-audio-de.html">Ton extrahieren</a></td><td><a href="./guide-voice-memo-mp3-de.html">Sprachmemo in MP3</a></td><td><a href="./guide-merge-audio-de.html">Audio zusammenfügen</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="guides-android">For Android</h3>
+    <div class="wrap">
+      <table class="grid">
+        <thead><tr><th>Language</th><th>Video to MP3</th><th>Recording to MP3</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">English</th><td><a href="./guide-android-video-to-mp3.html">Video to MP3</a></td><td><a href="./guide-android-recording-mp3.html">Recording to MP3</a></td></tr>
+          <tr lang="ja"><th scope="row">日本語</th><td><a href="./guide-android-video-to-mp3-ja.html">動画を MP3 に</a></td><td><a href="./guide-android-recording-mp3-ja.html">録音を MP3 に</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -113,7 +157,7 @@
       </table>
     </div>
 
-    <p class="updated">Updated <time datetime="2026-10-30">2026-10-30</time></p>
+    <p class="updated">Updated <time datetime="2026-12-27">2026-12-27</time></p>
   </main>
 
   <footer class="foot">
